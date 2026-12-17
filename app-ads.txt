@@ -1,0 +1,2 @@
+# AdMob authorised seller for Riding (Google Play). Published by scripts/publish-privacy-policy.sh.
+google.com, pub-9075209725371514, DIRECT, f08c47fec0942fa0
